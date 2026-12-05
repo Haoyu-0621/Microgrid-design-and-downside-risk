@@ -2150,7 +2150,7 @@ def run_baseline(
 
 
 def sensitivity_cases() -> list[dict[str, Any]]:
-    """Define 19 one-at-a-time settings, including two export-tariff reductions."""
+    """Define one-at-a-time settings for contractual and economic parameters."""
     baseline = {
         "gamma": cfg.BASELINE_GAMMA,
         "pv_capex_yuan_per_kw": cfg.PV_CAPEX,

@@ -13,8 +13,8 @@ outputs/
 gurobi.lic
 # Source documents and datasets are excluded except the four published inputs.
 *.xlsx
-!inputs/luoyuan_load.xlsx
-!inputs/luoyuan_pv_output.xlsx
+!inputs/expressway_service_area_load.xlsx
+!inputs/expressway_service_area_pv_output.xlsx
 !inputs/pv_reference_capacity.xlsx
 !inputs/fuzhou_tou_tariff.xlsx
 *.docx

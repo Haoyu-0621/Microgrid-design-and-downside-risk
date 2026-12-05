@@ -5,10 +5,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # Input workbooks
 INPUT_DIR = ROOT / "inputs"
-RAW_LOAD_FILE = INPUT_DIR / "luoyuan_load.xlsx"
-PV_PROFILE_FILE = INPUT_DIR / "luoyuan_pv_output.xlsx"
+RAW_LOAD_FILE = INPUT_DIR / "expressway_service_area_load.xlsx"
+PV_PROFILE_FILE = INPUT_DIR / "expressway_service_area_pv_output.xlsx"
 PV_REF_FILE = INPUT_DIR / "pv_reference_capacity.xlsx"
-PV_REF_NAME = "Luoyuan Service Area"
+PV_REF_NAME = "Expressway Service Area"
 TOU_FILE = INPUT_DIR / "fuzhou_tou_tariff.xlsx"
 N = 8760
 MONTH_DAYS = (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)

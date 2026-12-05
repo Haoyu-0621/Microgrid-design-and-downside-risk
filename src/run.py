@@ -44,7 +44,7 @@ def main(argv: list[str] | None = None) -> int:
     lhs.add_argument("--gamma-upper", type=float, default=cfg.LHS_GAMMA_BOUNDS[1])
     lhs.add_argument("--mutex-formulation", choices=("binary", "sos", "indicator"), default="sos")
     lhs.add_argument("--prepare-only", action="store_true", help="只生成场景，不求解")
-    sensitivity = commands.add_parser("sensitivity", help="实验一补充：19 个重优化敏感性情景")
+    sensitivity = commands.add_parser("sensitivity", help="实验一补充：参数敏感性分析")
     sensitivity.add_argument("--out", type=Path, default=cfg.SENSITIVITY_OUTPUT)
     sensitivity.add_argument("--threads", type=int, default=12)
     sensitivity.add_argument("--time-limit", type=float, default=1200.0)
